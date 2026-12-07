@@ -1,164 +1,161 @@
 city,open_roles
-San Francisco,3268
-New York,3145
-London,2156
-Palo Alto,1172
-Paris,795
-Berlin,693
-Los Angeles,676
-Bangalore,624
-Boston,608
-Munich,608
+San Francisco,3203
+New York,3136
+London,2135
+Palo Alto,1154
+Paris,776
+Berlin,701
+Los Angeles,667
+Bangalore,619
+Boston,603
+Munich,599
 Austin,573
-Toronto,547
-Washington DC,446
-Chicago,410
-Singapore,330
-Tel Aviv,327
-Seattle,327
-Barcelona,302
-Atlanta,279
-Denver,245
-Amsterdam,226
-Dallas,216
-Houston,216
-São Paulo,204
-Sydney,201
-Mexico City,193
-Stockholm,186
-Madrid,180
-Hyderabad,180
-Montreal,169
-Vancouver,160
-Tokyo,159
-San Diego,154
-Warsaw,143
-Kitchener,143
-Dublin,142
+Toronto,534
+Washington DC,439
+Chicago,402
+Seattle,323
+Tel Aviv,322
+Singapore,316
+Barcelona,295
+Atlanta,274
+Denver,244
+Dallas,222
+Amsterdam,220
+Houston,210
+Sydney,196
+São Paulo,193
+Stockholm,187
+Warsaw,185
+Mexico City,183
+Madrid,177
+Pune,177
+Hyderabad,175
+Montreal,172
+Tokyo,157
+Vancouver,155
+Kitchener,142
 Zurich,141
-Pune,141
-Jersey,131
-Delhi,128
-Miami,115
-Copenhagen,113
-Hamburg,108
+Dublin,139
+San Diego,135
+Delhi,134
+Jersey,132
+Copenhagen,117
+Miami,114
 Milan,104
+Hamburg,104
 Frankfurt,100
-Kuala Lumpur,92
-Hong Kong,91
+Kuala Lumpur,97
+Kyiv,91
 Cambridge,90
-Salt Lake City,90
-Kyiv,90
+Salt Lake City,89
+Hong Kong,89
 Lisbon,85
-Cologne,79
-Prague,77
-Dubai,76
-Vienna,75
-Manchester,74
-Philadelphia,74
-Melbourne,73
-Lausanne,72
-Nashville,70
+Prague,82
+Helsinki,80
+Cologne,78
+Vienna,77
+Dubai,75
+Philadelphia,73
+Manchester,71
+Budapest,71
+Lausanne,71
+Melbourne,69
 Manila,69
-Luxembourg,66
+Nashville,68
 Campinas,66
-Bristol,64
-Mumbai,63
-Helsinki,63
-Budapest,63
-Brisbane,60
-Phoenix,59
-Shanghai,59
-Cairo,57
-Kansas City,55
-Düsseldorf,54
-Abu Dhabi,51
-Ghent,48
+Luxembourg,65
+Shanghai,64
+Bristol,63
+Brisbane,61
+Mumbai,59
+Phoenix,58
+Cairo,56
+Düsseldorf,53
+Kansas City,52
+Abu Dhabi,49
+Ghent,47
 Bordeaux,46
-Vilnius,45
-Seoul,44
-Santa Cruz,44
-Taipei,44
+Oslo,46
+Seoul,45
+Taipei,45
+Buenos Aires,44
+Vilnius,44
+Santa Cruz,43
 Porto,42
-Buenos Aires,42
-Oslo,42
-Brescia,42
 Bucharest,41
-Bangkok,40
-Brussels,40
 Oxford,38
-Aachen,38
 Chennai,37
 Kraków,37
-Riyadh,34
-Cape Town,34
+Bangkok,36
+Brussels,36
+Brescia,36
+Aachen,35
 Belfast,34
-Stuttgart,32
-Oakland,32
-Jakarta,32
-Sofia,31
+Stuttgart,33
+Riyadh,33
+Cape Town,33
 Reading,31
-Utrecht,30
-Lagos,30
-Wilmington,29
-Hanoi,29
-Birmingham,27
+Oakland,31
+Jakarta,31
+Sofia,29
+Utrecht,29
+Wilmington,28
+Birmingham,28
+Lagos,28
+Santiago,27
 The Hague,26
-Toulouse,26
-Santiago,26
+Almaty,25
 Ottawa,25
+Toulouse,25
 Delft,24
-Bremen,23
+Hanoi,24
+Nicosia,24
 Edinburgh,23
 Belgrade,23
-Eindhoven,23
-Almaty,22
-Lyon,22
+Bremen,22
 Lima,22
+Lyon,22
+Eindhoven,22
 Leeds,22
-Rome,22
-Glasgow,21
 Valencia,20
+Glasgow,20
+Rome,20
 Tallinn,19
 Ulm,18
 Istanbul,18
 Rotterdam,18
-Nicosia,18
 Cardiff,17
+Shenzhen,17
 Brighton,17
+Ljubljana,17
 Grenoble,17
+Athens,17
 Leuven,16
 Johannesburg,16
 Nairobi,16
 Marseille,16
 Riga,15
-Ljubljana,15
+Beijing,15
 Auckland,15
 Karlsruhe,15
-Milton Keynes,14
-Shenzhen,13
+Florence,14
+Cork,13
 Heidelberg,13
-Florence,13
-Antwerp,13
-Ahmedabad,12
-Beijing,12
+Milton Keynes,13
+Bratislava,13
 Lviv,12
-Cork,12
-Southampton,12
 Málaga,11
-Hanover,11
 Zaragoza,11
 Casablanca,11
+Malmö,11
+Antwerp,11
 Newcastle,11
-Athens,11
-Limerick,10
+Southampton,11
 Reykjavík,10
-Malmö,10
+Ahmedabad,10
 Nantes,10
-Bratislava,10
-Nuremberg,10
 Leiden,9
-Tunis,9
+Nottingham,9
 Kaunas,9
 Seville,9
 Tipperary,8
@@ -173,18 +170,20 @@ Rennes,8
 Sheffield,8
 St. Gallen,8
 Haifa,8
-Nottingham,7
+Nuremberg,8
+Hanover,8
+Limerick,7
 Bologna,7
 Cluj,7
+Zagreb,7
 Lille,7
 Trondheim,7
 Kampala,7
+Tunis,6
 Gdańsk,6
-Zagreb,6
 Gothenburg,6
 Tampere,6
 Wrocław,6
-Regensburg,6
 Strasbourg,6
 Aix-en-Provence,5
 Augsburg,5
@@ -192,23 +191,26 @@ Modena,5
 Wexford,5
 Norwich,5
 Pardubice,5
-Freiburg,5
 Münster,5
-Leipzig,4
-Turku,4
+Perth,4
+Tirana,4
 Bern,4
+Regensburg,4
+Freiburg,4
 Ostrava,3
+Leipzig,3
+Turku,3
 Turin,3
+Timișoara,3
 Graz,3
-Perth,3
 Abidjan,3
 Naples,3
 Liverpool,3
+Split,2
+Kolkata,2
 Kilkenny,2
 Doha,2
 Kochi,2
-Poznań,2
-Tirana,2
 Verona,2
 Jaipur,2
 Nice,2
@@ -223,15 +225,14 @@ Coimbra,2
 Linz,1
 Tartu,1
 Lugano,1
-Timișoara,1
 Skopje,1
 Groningen,1
 Quito,1
-Split,1
 Padua,1
 Genoa,1
 Basel,1
 Valletta,1
+Poznań,1
 Katowice,1
 Liège,1
 Braga,1
