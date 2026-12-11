@@ -2,7 +2,7 @@
 
 > Open roles at venture-backed startups, read every morning directly from each
 > company's own careers page. Free, no account, no recruiters, no paid listings.
-> 46,442 open roles at 4,297 funded companies, as of 2026-12-10.
+> 46,847 open roles at 4,291 funded companies, as of 2026-12-11.
 
 Every figure on this site is a count, never an estimate or a model. Roles come
 from the companies' own applicant tracking systems (ashby, bamboohr, breezy, greenhouse, lever, personio
@@ -10,7 +10,7 @@ and others). A role that is taken down disappears here the next morning.
 
 ## Data and reports
 - [Observatory](https://tractionjobs.com/observatory/): original counts on startup hiring, free to quote
-- [Which ATS startups use](https://tractionjobs.com/observatory/ats-market-share/): share across 4,297 venture-backed companies, rebuilt daily
+- [Which ATS startups use](https://tractionjobs.com/observatory/ats-market-share/): share across 4,291 venture-backed companies, rebuilt daily
 
 ## Browse
 - [All open roles](https://tractionjobs.com/)
