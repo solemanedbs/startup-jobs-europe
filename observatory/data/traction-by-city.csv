@@ -1,234 +1,233 @@
 city,open_roles
-San Francisco,3052
-New York,2863
-London,1991
-Palo Alto,1077
-Paris,726
-Berlin,633
-Los Angeles,585
-Munich,573
-Bangalore,568
-Boston,526
-Austin,521
-Toronto,492
-Washington DC,442
-Chicago,368
-Singapore,336
-Tel Aviv,328
-Barcelona,314
-Dallas,232
-Pune,231
-Denver,228
-Seattle,219
-Houston,212
-Amsterdam,208
-Atlanta,204
-Sydney,201
-Montreal,178
-Mexico City,177
-Stockholm,176
-São Paulo,174
-Hyderabad,170
-Warsaw,168
-Madrid,157
-Tokyo,156
-Vancouver,149
-Dublin,145
+San Francisco,3078
+New York,2849
+London,1967
+Palo Alto,1085
+Paris,720
+Berlin,641
+Los Angeles,593
+Munich,591
+Boston,529
+Bangalore,528
+Austin,495
+Toronto,489
+Washington DC,438
+Chicago,359
+Singapore,339
+Tel Aviv,338
+Barcelona,284
+Dallas,237
+Amsterdam,223
+Denver,217
+Seattle,211
+Houston,207
+Atlanta,205
+Pune,202
+Sydney,200
+Stockholm,183
+Montreal,179
+Mexico City,174
+Madrid,165
+Warsaw,163
+Hyderabad,160
+Dublin,155
+Tokyo,150
+Vancouver,144
+São Paulo,139
+Zurich,125
 Kitchener,125
-Jersey,125
-Kuala Lumpur,118
-Zurich,118
-San Diego,117
-Delhi,110
-Hong Kong,101
-Milan,100
-Copenhagen,98
-Cambridge,94
-Hamburg,91
-Lisbon,91
-Frankfurt,90
-Manchester,82
-Kyiv,82
-Miami,80
+Kuala Lumpur,122
+Jersey,118
+San Diego,107
+Delhi,103
+Hong Kong,103
+Milan,98
+Copenhagen,97
+Hamburg,94
+Cambridge,90
+Manchester,85
+Frankfurt,85
+Miami,82
+Kyiv,81
+Lisbon,81
 Dubai,80
-Cologne,79
-Prague,77
-Melbourne,72
-Lausanne,72
-Nashville,72
-Helsinki,67
-Philadelphia,66
-Phoenix,65
-Manila,64
-Salt Lake City,61
-Vienna,61
-Campinas,61
-Taipei,60
-Budapest,60
-Shanghai,59
-Cairo,54
-Seoul,53
+Lausanne,79
+Cologne,76
+Nashville,73
+Prague,71
+Melbourne,70
+Phoenix,69
+Manila,69
+Helsinki,68
+Salt Lake City,64
+Philadelphia,59
+Vienna,59
+Budapest,59
+Seoul,55
+Taipei,54
+Shanghai,54
+Cairo,52
 Buenos Aires,52
 Bristol,49
-Ghent,48
 Kansas City,47
+Luxembourg,47
+Ghent,47
 Oslo,46
-Luxembourg,44
 Chennai,43
 Oxford,43
-Düsseldorf,43
-Mumbai,42
-Bangkok,42
-Vilnius,42
-Brussels,42
-Brescia,41
-Bucharest,40
-Sofia,39
-Kraków,39
-Bordeaux,38
-Porto,37
-Utrecht,37
+Bucharest,41
+Bangkok,41
+Mumbai,40
+Brescia,40
+Porto,39
+Düsseldorf,38
+Kraków,37
+Brussels,37
+Santa Cruz,36
+Utrecht,36
 Abu Dhabi,36
+Bordeaux,36
+Vilnius,36
+Campinas,36
 Wilmington,35
-Santa Cruz,35
-Stuttgart,34
+Sofia,34
+Ottawa,34
 Belfast,34
-Birmingham,33
-Hanoi,32
-Riyadh,30
-Ottawa,30
-Santiago,30
-Cape Town,28
-The Hague,28
-Toulouse,26
+Stuttgart,32
+The Hague,29
+Birmingham,29
+Riyadh,28
+Shenzhen,28
+Lyon,27
+Nicosia,26
+Cape Town,26
+Delft,26
+Bremen,26
 Aachen,26
-Delft,25
-Almaty,25
-Shenzhen,25
-Lyon,25
-Ulm,24
+Santiago,26
+Hanoi,25
+Ulm,25
+Cardiff,24
+Almaty,24
 Leeds,24
-Bremen,23
-Reading,23
-Nicosia,23
+Toulouse,23
+Brisbane,22
+Oakland,22
+Valencia,22
+Jakarta,22
 Lagos,22
-Cardiff,21
-Jakarta,21
-Lima,21
-Brisbane,20
-Brighton,20
+Reading,20
 Tallinn,20
-Beijing,19
-Valencia,19
-Oakland,19
-Johannesburg,18
+Brighton,20
+Lima,20
+Auckland,18
+Leiden,18
+Cork,18
 Istanbul,18
-Cork,17
+Belgrade,18
+Beijing,17
 Ljubljana,17
 Nairobi,17
-Grenoble,17
 Edinburgh,17
-Eindhoven,17
-Rome,16
-Karlsruhe,16
-Rotterdam,16
-Auckland,15
-Malmö,15
-Florence,15
+Rotterdam,17
+Athens,16
+Grenoble,16
+Malmö,16
+Leuven,15
 Marseille,15
-Leuven,14
+Karlsruhe,15
+Florence,15
+Bern,14
+Eindhoven,14
+Johannesburg,13
 Zaragoza,13
 Antwerp,13
-Bern,13
-Riga,12
-Newcastle,12
-Tunis,12
-Zagreb,12
+Tunis,13
 Southampton,12
+Zagreb,12
+St. Gallen,12
+Leipzig,11
+Rome,11
 Brno,11
+Nantes,11
 Milton Keynes,11
 Lviv,11
-Belgrade,11
+Glasgow,11
 Casablanca,11
-Athens,11
-Leipzig,10
-Heidelberg,10
-Málaga,10
+Riga,10
 Lille,10
-Glasgow,10
-Bologna,10
+Gdańsk,10
+Heidelberg,10
 Geneva,10
-St. Gallen,10
-Nantes,9
+Newcastle,10
+Hanover,10
+Málaga,9
+Bologna,9
 Seville,9
 Rennes,9
 Tipperary,8
-Leiden,8
-Gdańsk,8
-Reykjavík,8
-Dresden,8
-Tampere,8
-Strasbourg,8
-Hanover,8
-Zug,7
+Tampere,7
 Modena,7
-Panama City,7
+Reykjavík,7
+Dresden,7
 Galway,7
-Trondheim,7
-Nuremberg,7
 Kampala,7
+Strasbourg,7
+Limerick,7
 Ostrava,6
+Cluj,6
+Freiburg,6
 Verona,6
-Sheffield,6
-Kaunas,6
+Panama City,6
 Gothenburg,6
+Trondheim,6
 Haifa,6
-Limerick,6
-Wrocław,6
-Guernsey,6
+Nuremberg,6
+Zug,5
+Sheffield,5
 Montpellier,5
 Augsburg,5
 Nottingham,5
-Bratislava,5
 Pardubice,5
-Freiburg,5
-Aix-en-Provence,4
+Wrocław,5
+Guernsey,5
 Turku,4
+Aix-en-Provence,4
+Timișoara,4
 Norwich,4
-Cluj,4
 Aarhus,4
-Ahmedabad,4
+Bratislava,4
+Münster,4
 Regensburg,4
 Tirana,4
 Liverpool,4
 Łódź,3
+Kaunas,3
 Wexford,3
-Turin,3
-Kochi,3
-Münster,3
-Timișoara,3
-Abidjan,3
+Nice,3
 Naples,3
-Kilkenny,3
+Groningen,3
+Abidjan,3
+Ahmedabad,3
 Graz,2
+Bergen,2
 Genoa,2
 Jerusalem,2
-Nice,2
+Turin,2
 San José,2
+Kochi,2
 Kathmandu,2
-Groningen,2
 Basel,2
-Bergen,1
-Maribor,1
 Kolkata,1
+Maribor,1
 Odense,1
 Doha,1
 Lugano,1
 Padua,1
-Split,1
+Quito,1
 Bilbao,1
 Thessaloniki,1
 Perth,1
 Accra,1
 Katowice,1
-Liège,1
+Kilkenny,1
