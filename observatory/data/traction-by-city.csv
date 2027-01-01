@@ -1,216 +1,215 @@
 city,open_roles
 San Francisco,2965
-New York,2687
-London,1871
-Palo Alto,998
-Paris,694
-Berlin,642
-Munich,560
-Los Angeles,537
-Boston,513
-Bangalore,510
-Austin,478
-Toronto,464
-Washington DC,401
-Chicago,364
-Tel Aviv,322
-Singapore,314
-Barcelona,286
-Dallas,231
-Denver,212
-Houston,212
-Amsterdam,210
-Seattle,209
-Atlanta,202
-Sydney,193
-Pune,191
-Stockholm,177
-Warsaw,160
-Dublin,159
-Tokyo,153
-Madrid,152
-Montreal,151
-Vancouver,147
+New York,2686
+London,1866
+Palo Alto,1001
+Paris,692
+Berlin,634
+Munich,558
+Los Angeles,531
+Boston,512
+Bangalore,499
+Austin,475
+Toronto,471
+Washington DC,404
+Chicago,361
+Tel Aviv,320
+Singapore,315
+Barcelona,261
+Dallas,233
+Amsterdam,212
+Seattle,211
+Houston,210
+Atlanta,204
+Denver,200
+Sydney,191
+Stockholm,179
+Warsaw,164
+Dublin,160
+Montreal,154
+Madrid,153
+Tokyo,148
+Pune,146
 São Paulo,144
-Mexico City,143
-Hyderabad,141
+Vancouver,144
+Mexico City,141
+Hyderabad,140
 Zurich,120
-Kitchener,117
-Jersey,113
-San Diego,107
+Kitchener,119
+San Diego,110
+Jersey,109
 Kuala Lumpur,106
-Hong Kong,103
-Delhi,97
-Hamburg,97
-Copenhagen,96
-Milan,94
-Cambridge,88
-Lisbon,86
-Dubai,85
-Frankfurt,82
+Hong Kong,102
+Delhi,99
+Milan,97
+Copenhagen,95
+Hamburg,92
+Cambridge,87
+Lisbon,87
+Dubai,84
+Frankfurt,83
+Miami,79
+Cologne,78
 Kyiv,78
 Lausanne,78
-Cologne,77
-Miami,77
 Manchester,76
-Melbourne,71
-Phoenix,70
-Prague,69
-Nashville,69
+Phoenix,72
+Melbourne,72
+Nashville,72
+Prague,70
 Cairo,66
-Helsinki,62
-Philadelphia,61
-Manila,61
-Salt Lake City,59
-Shanghai,58
+Helsinki,63
+Buenos Aires,61
+Manila,60
 Vienna,58
-Buenos Aires,57
-Seoul,55
+Salt Lake City,57
+Philadelphia,57
+Shanghai,55
+Taipei,54
+Seoul,52
 Budapest,52
-Brescia,50
 Bristol,49
-Kansas City,49
 Porto,49
-Taipei,47
-Ghent,47
-Mumbai,46
+Ghent,48
+Brescia,47
+Kansas City,46
+Mumbai,45
 Luxembourg,44
 Oxford,44
-Oslo,41
-Vilnius,38
+Oslo,40
+Abu Dhabi,40
+Vilnius,39
+Bangkok,38
 Bucharest,38
-Abu Dhabi,38
-Campinas,38
-Chennai,36
+Campinas,37
+Sofia,36
+Wilmington,36
+Utrecht,36
 Düsseldorf,36
-Sofia,35
 Bordeaux,35
-Utrecht,35
 Belfast,35
-Wilmington,35
+Beijing,34
 Stuttgart,34
-Kraków,34
 Brussels,34
-Bangkok,33
+Chennai,33
+Kraków,33
 Ottawa,33
-Beijing,32
+Hanoi,32
 Santa Cruz,32
-Cape Town,29
+Riyadh,30
+Cape Town,30
 The Hague,29
 Oakland,29
-Birmingham,29
 Bremen,28
 Aachen,28
-Riyadh,27
 Delft,27
+Birmingham,27
 Lyon,26
-Shenzhen,25
+Brisbane,25
+Santiago,25
 Ulm,25
-Santiago,24
+Shenzhen,24
+Tallinn,23
 Toulouse,23
-Hanoi,23
-Brisbane,22
-Tallinn,22
+Almaty,21
+Cork,21
 Lagos,21
 Leeds,21
 Valencia,21
 Nicosia,20
-Almaty,20
-Cork,20
 Karlsruhe,20
 Brighton,20
+Istanbul,19
 Eindhoven,19
 Jakarta,19
+Florence,19
 Rotterdam,18
+Nairobi,18
 Reading,18
-Florence,18
-Cardiff,17
 Athens,17
 Ljubljana,17
-Istanbul,17
 Grenoble,17
 Leiden,17
-Nairobi,17
-Edinburgh,17
 Malmö,16
-Lima,16
+Edinburgh,16
 Leuven,15
+Lima,15
 Johannesburg,14
 Marseille,14
 Bern,14
 Auckland,14
 Zaragoza,13
+Southampton,12
 Belgrade,12
 Antwerp,12
 Brno,12
 St. Gallen,12
 Leipzig,11
 Riga,11
-Southampton,11
 Nantes,11
 Milton Keynes,11
+Lviv,11
 Zagreb,11
+Glasgow,10
 Augsburg,10
-Lviv,10
 Tunis,10
 Geneva,10
 Hanover,10
+Tipperary,9
 Gdańsk,9
-Glasgow,9
 Montpellier,9
 Lille,9
 Heidelberg,9
+Málaga,9
 Bologna,9
 Seville,9
 Rennes,9
-Tipperary,8
-Málaga,8
 Casablanca,8
 Rome,8
 Kampala,8
 Zug,7
+Cardiff,7
 Galway,7
 Tampere,7
 Reykjavík,7
 Newcastle,7
 Strasbourg,7
+Limerick,7
+Sheffield,6
+Haifa,6
 Freiburg,6
 Verona,6
-Modena,6
+Nottingham,6
 Panama City,6
 Dresden,6
 Trondheim,6
 Nuremberg,6
 Wrocław,6
-Limerick,6
+Guernsey,6
 Ostrava,5
-Haifa,5
+Modena,5
 Norwich,5
 Gothenburg,5
-Nottingham,5
 Nice,5
-Guernsey,5
+Pardubice,5
 Perth,4
 Turku,4
-Sheffield,4
 Padua,4
 Bergen,4
+Naples,4
 Münster,4
 Regensburg,4
-Pardubice,4
 Ahmedabad,4
 Tirana,4
 Aix-en-Provence,3
-San José,3
 Kolkata,3
+San José,3
 Wexford,3
 Aarhus,3
 Abidjan,3
-Naples,3
 Timișoara,3
 Groningen,3
 Bratislava,3
-Liverpool,3
 Cluj,2
 Graz,2
 Kaunas,2
@@ -220,6 +219,7 @@ Accra,2
 Turin,2
 Kochi,2
 Basel,2
+Liverpool,2
 Katowice,1
 Maribor,1
 Łódź,1
