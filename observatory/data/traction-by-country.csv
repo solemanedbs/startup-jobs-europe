@@ -1,71 +1,71 @@
 country,open_roles
-United States,20832
-United Kingdom,3363
-Germany,2315
-Canada,1948
-India,1425
-France,1181
-Spain,629
-Netherlands,518
-Australia,388
-Israel,369
-Mexico,351
-Poland,332
-Singapore,323
-Switzerland,322
+United States,20818
+United Kingdom,3288
+Germany,2287
+Canada,1922
+India,1474
+France,1148
+Spain,625
+Netherlands,501
+Australia,386
+Israel,361
+Mexico,340
+Poland,330
+Singapore,327
+Switzerland,318
 Brazil,297
-Ireland,276
-Italy,276
-Sweden,268
-China,255
+Ireland,274
+Italy,269
+Sweden,267
 Philippines,233
 Japan,203
-Portugal,178
-Belgium,174
-United Arab Emirates,140
-Ukraine,129
-Malaysia,126
-Denmark,121
-Hong Kong,106
-Czechia,103
-Argentina,95
+China,181
+Portugal,174
+Belgium,172
+United Arab Emirates,143
+Ukraine,128
+Malaysia,122
+Denmark,120
+Hong Kong,105
+Czechia,102
+Argentina,92
 Austria,91
-Finland,89
-Taiwan,86
+Finland,88
 South Korea,85
-Egypt,84
+Egypt,81
 Norway,78
-Romania,63
-Colombia,62
-South Africa,61
-Hungary,61
+Taiwan,78
+Colombia,61
+South Africa,60
 Bulgaria,59
-Chile,58
+Romania,58
+Hungary,57
+Chile,55
 Thailand,52
-Lithuania,50
-Luxembourg,44
+Lithuania,51
+Luxembourg,47
 Kenya,43
-Saudi Arabia,42
-Vietnam,41
+Saudi Arabia,40
+Vietnam,37
 Nigeria,35
-Greece,32
+Greece,33
 Estonia,32
-Cyprus,30
-Türkiye,30
+Cyprus,29
+Türkiye,29
 Peru,29
 Indonesia,27
+Slovenia,26
 Pakistan,25
 Uganda,24
-Slovenia,22
 Kazakhstan,21
 New Zealand,21
 Latvia,19
 Malta,19
 Costa Rica,17
-Serbia,16
+Serbia,15
 Jordan,15
-Croatia,12
 Tunisia,11
+Croatia,11
 Morocco,10
 Iceland,7
 Slovakia,7
@@ -83,4 +83,3 @@ Ecuador,1
 Kuwait,1
 Cameroon,1
 Rwanda,1
-Sri Lanka,1
